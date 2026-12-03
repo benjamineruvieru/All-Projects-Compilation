@@ -1,4 +1,4 @@
-# ChiChat
+# ChitChat
 ### Chit-Chat is a command line chatting software designed for developers to communicate with each other. In addition to being a regular chatting tool, it offers a range of interesting features, such as a ranking system for developers, a search tool for finding other developers with specific tech stacks, and more. Chit-Chat aims to add a bit of social life to developers who are often labeled "introverts" by providing a means of communication through a terminal.
 
 ## Technologies Used
